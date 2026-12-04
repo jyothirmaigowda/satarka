@@ -1,0 +1,14 @@
+Item No,Description,Unit,Quantity,BOQ Unit Rate (₹),BOQ Total (₹),HSN/SAC Code
+1,Earthwork excavation in all types of soil,Cum,5000,185,925000,9954
+2,Providing and laying PCC M15 grade,Cum,800,4200,3360000,9954
+3,Providing and laying RCC M25 grade,Cum,1200,6850,8220000,9954
+4,Reinforcement steel (Fe500),MT,185,68500,12672500,7214
+5,Structural steel fabrication & erection,MT,45,85000,3825000,7308
+6,Bituminous concrete (BC) 50mm thick,Sqm,8500,485,4122500,9954
+7,Dense bituminous macadam (DBM) 75mm,Sqm,8500,365,3102500,9954
+8,Granular sub-base (GSB) 200mm,Cum,2200,1250,2750000,9954
+9,Wet mix macadam (WMM) 250mm,Cum,2500,1450,3625000,9954
+10,Pipe culvert NP3 class 1200mm dia,Rm,120,4850,582000,9954
+11,Road markings & signage,LS,1,450000,450000,9954
+12,Quality control & testing,LS,1,285000,285000,9954
+TOTAL,,,48727000,,48727000,

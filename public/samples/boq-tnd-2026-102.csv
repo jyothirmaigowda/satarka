@@ -1,0 +1,14 @@
+Item No,Description,Unit,Quantity,BOQ Unit Rate (₹),BOQ Total (₹),HSN/SAC Code
+1,Earthwork excavation in all types of soil,Cum,3200,195,624000,9954
+2,Providing and laying PCC M15 grade,Cum,550,4350,2392500,9954
+3,Providing and laying RCC M30 grade,Cum,950,7200,6840000,9954
+4,Reinforcement steel (Fe500D),MT,155,69500,10772500,7214
+5,Structural steel fabrication & erection,MT,38,88000,3344000,7308
+6,Micro-silica concrete for durability,Cum,180,9800,1764000,9954
+7,Expansion joints & bearings,Nos,24,42500,1020000,7308
+8,Waterproofing membrane system,Sqm,2800,1150,3220000,9954
+9,Approach slab & pavements,Cum,420,5850,2457000,9954
+10,Crash barrier & railings,Rm,680,3850,2618000,9954
+11,Electrical & lighting works,LS,1,850000,850000,9954
+12,Quality control & testing,LS,1,320000,320000,9954
+TOTAL,,,36222000,,36222000,

@@ -1,0 +1,63 @@
+{
+  "corrigendum_number": "CORR/PWD/2026-27/0042",
+  "corrigendum_date": "2026-07-15",
+  "tender_id": "TND-2026-104",
+  "original_estimate": 36637500,
+  "revised_estimate": 40689225,
+  "increase_percentage": 11.06,
+  "approval_authority": "Chief Engineer, PWD Maharashtra",
+  "approval_reference": "PWD/CE/2026-27/APPROVAL/0187",
+  "approval_date": "2026-07-10",
+  "justification": "Monsoon slope protection works necessitated by unexpected geological conditions encountered during excavation. Additional geotechnical investigation revealed unstable strata requiring enhanced slope stabilization measures including soil nailing, shotcreting, and additional drainage. Corrigendum issued vide GO No. PWD/2026-27/189 dated 2026-07-05.",
+  "line_item_changes": [
+    {
+      "item_no": 3,
+      "description": "Granular sub-base (GSB) Gr-III 200mm",
+      "original_rate": 1180,
+      "revised_rate": 1220,
+      "change_reason": "Upgraded to Gr-II material per geotechnical recommendation for slope stability"
+    },
+    {
+      "item_no": 8,
+      "description": "Bituminous concrete (BC) 40mm",
+      "original_rate": 465,
+      "revised_rate": 495,
+      "change_reason": "Polymer modified binder (PMB-70) specified for high rainfall zone durability"
+    }
+  ],
+  "additional_items": [
+    {
+      "description": "Soil nailing with galvanized bars",
+      "unit": "Rm",
+      "quantity": 12500,
+      "rate": 1850,
+      "amount": 23125000,
+      "justification": "Slope stabilization for cuts >8m height in weathered basalt"
+    },
+    {
+      "description": "Shotcreting with wire mesh reinforcement",
+      "unit": "Sqm",
+      "quantity": 8500,
+      "rate": 1450,
+      "amount": 12325000,
+      "justification": "Surface protection against erosion during monsoon"
+    },
+    {
+      "description": "Sub-surface drainage pipe 150mm perforated",
+      "unit": "Rm",
+      "quantity": 3200,
+      "rate": 850,
+      "amount": 2720000,
+      "justification": "Interception of subsurface water in cut slopes"
+    }
+  ],
+  "total_additional_amount": 38170000,
+  "revised_contract_value": 74857500,
+  "status": "Approved",
+  "documents_attached": [
+    "Geotechnical_Investigation_Report_GTR-2026-045.pdf",
+    "Slope_Stability_Analysis_SSA-2026-012.pdf",
+    "Corrigendum_GO_PWD-2026-27-189.pdf",
+    "Revised_Drawings_DWG-2026-27-456.pdf"
+  ]
+}

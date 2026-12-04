@@ -1,0 +1,15 @@
+Item No,Description,Unit,Quantity,BOQ Unit Rate (₹),BOQ Total (₹),HSN/SAC Code
+1,Site clearance & jungle clearance,Hect,2.5,85000,212500,9954
+2,Earthwork in embankment (borrowed),Cum,12000,175,2100000,9954
+3,Granular sub-base (GSB) Gr-III 200mm,Cum,3500,1180,4130000,9954
+4,Wet mix macadam (WMM) 250mm,Cum,4200,1380,5796000,9954
+5,Prime coat (MC-30),Sqm,18500,42,777000,9954
+6,Tack coat (RS-1),Sqm,18500,28,518000,9954
+7,Dense bituminous macadam (DBM) 90mm,Sqm,18500,425,7862500,9954
+8,Bituminous concrete (BC) 40mm,Sqm,18500,465,8602500,9954
+9,Shoulder construction (earthen),Cum,1800,195,351000,9954
+10,Road signs & markings,LS,1,485000,485000,9954
+11,Guard rails & crash barriers,Rm,650,3200,2080000,7308
+12,Cross drainage works (pipe culverts),Nos,18,185000,3330000,9954
+13,Quality control & testing,LS,1,385000,385000,9954
+TOTAL,,,36637500,,36637500,

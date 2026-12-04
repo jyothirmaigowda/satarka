@@ -1,0 +1,15 @@
+Item No,Description,Unit,Quantity,BOQ Unit Rate (₹),BOQ Total (₹),HSN/SAC Code
+1,Site clearance & dismantling,Sqm,4500,85,382500,9954
+2,Earthwork excavation for foundation,Cum,2800,210,588000,9954
+3,PCC M15 for foundation bed,Cum,420,4150,1743000,9954
+4,RCC M25 for footings & columns,Cum,680,6950,4726000,9954
+5,Reinforcement steel (Fe500),MT,98,68800,6742400,7214
+6,Brickwork in superstructure,Cum,1250,5850,7312500,9954
+7,Internal & external plastering,Sqm,6800,385,2618000,9954
+8,Flooring - vitrified tiles,Sqm,3200,1150,3680000,9954
+9,Doors, windows & glazing,Nos,145,18500,2682500,7610
+10,Internal water supply & sanitary,LS,1,1850000,1850000,9954
+11,Electrical wiring & fixtures,LS,1,2100000,2100000,9954
+12,Fire fighting system,LS,1,950000,950000,9954
+13,External development & landscaping,LS,1,720000,720000,9954
+TOTAL,,,36034900,,36034900,
